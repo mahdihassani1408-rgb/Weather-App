@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.container{
+    width: 26rem;
+    margin-top: 6rem;
+    border: 1px solid #fb7bbe;
+    border-radius: 15px;
+    background: linear-gradient(to right,#6096fd, #fb7bbe);
+}
+
+.title{
+    margin-top: 0.8rem;
+    margin-left: 1.2rem;
+    font-size: 2.2rem;
+}
+
+.search-box{
+    margin-top: 0.7rem;
+    margin-left: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.search-input{
+    padding: 0.5rem;
+    border-radius: 20px;
+    border: 0;
+}
+
+.search-box button{
+    border: 0;
+    border-radius: 16px;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.search-box button:hover{
+    background-color: #bcb6bd;
+}
+
+#data-box{
+    display: none;
+}
+
+.data-box-1{
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.city-name{
+    font-size: 1.8rem;
+}
+
+.img-data{
+    width: 6.5rem;
+    height: 6.5rem;
+    margin-top: 1.2rem;
+}
+
+.temperature{
+    margin-top: 1.2rem;
+    margin-bottom: 0.8rem;
+    font-size: 1.5rem;
+}
+
+.data-box-2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 2rem;
+}
+
+.humidity{
+    width: 8rem;
+    height: 5rem;
+    font-size: 1.5rem;
+}
+
+.wind-speed{
+    width: 8rem;
+    height: 5rem;
+    font-size: 1.5rem;    
+}
