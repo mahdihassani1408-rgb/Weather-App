@@ -11,7 +11,7 @@ body{
 }
 
 .container{
-    width: 26rem;
+    width: 32rem;
     margin-top: 6rem;
     border: 1px solid #fb7bbe;
     border-radius: 15px;
@@ -25,27 +25,36 @@ body{
 }
 
 .search-box{
-    margin-top: 0.7rem;
-    margin-left: 1rem;
+    margin: 1.6rem 0.7rem;
     margin-bottom: 0.5rem;
     font-size: 1.2rem;
 }
 
 .search-input{
-    padding: 0.5rem;
+    font-size: 1rem;
+    padding: 0.4rem;
     border-radius: 20px;
     border: 0;
+}
+
+.search-label{
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-left: 1rem;
 }
 
 .search-box button{
     border: 0;
     border-radius: 16px;
     padding: 0.5rem;
+    margin: 0 0.5rem;
     cursor: pointer;
+    font-weight: 500;
 }
 
 .search-box button:hover{
-    background-color: #bcb6bd;
+    background-color: #57bce4;
+    box-shadow: 0 4px 15px rgba(50, 155, 216, 0.616);
 }
 
 #data-box{
@@ -89,4 +98,16 @@ body{
     width: 8rem;
     height: 5rem;
     font-size: 1.5rem;    
+}
+
+@media(max-width:768px){
+
+    .container{
+        width: 24rem;
+    }
+
+    .search-input{
+        margin-top: 0.8rem;
+    }
+
 }
