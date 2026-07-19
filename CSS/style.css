@@ -103,11 +103,24 @@ body{
 @media(max-width:768px){
 
     .container{
-        width: 24rem;
+        width: 23rem;
     }
 
     .search-input{
         margin-top: 0.8rem;
+        padding: 0.3rem;
+    }
+
+    .title{
+        font-size: 1.9rem;
+    }
+
+    .search-label{
+        font-size: 1.2rem;
+    }
+
+    .search-box button{
+        padding: 0.4rem;
     }
 
 }
