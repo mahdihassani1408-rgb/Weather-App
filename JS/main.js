@@ -2,13 +2,23 @@ import getWeather from "./fetchData.js";
 
     const searchInput = document.querySelector(".search-input");
     const searchBtn = document.querySelector(".search-btn");
+    const errorMessage = document.querySelector("#errorMessage");
+    const errorText = document.querySelector("#errorText");
     const cityName = document.querySelector(".city-name");
     const imgData = document.querySelector(".img-data");
     const temp = document.querySelector(".temperature");
-    const humidity = document.querySelector(".humidity");
-    const windSpeed = document.querySelector(".wind-speed");
+    const humidity = document.querySelector("#humidity");
+    const windSpeed = document.querySelector("#wind-speed");
 
     const dataBox = document.getElementById("data-box");
+
+    function showError(msg){
+        errorText.textContent = msg || 'Could not found the city';
+        errorMessage.classList.add('show');
+        setTimeout(() => {
+            errorMessage.classList.remove('show');
+        }, 4000);
+    }
 
     searchBtn.addEventListener('click', async () =>{
 
@@ -30,8 +40,10 @@ import getWeather from "./fetchData.js";
 
         }
         catch(error){
-            console.error(error);
-            alert('city not found. please try again.');
+            showError();
+        }
+        finally{
+            searchInput.value = "";
         }
     });
 

@@ -8,24 +8,54 @@
 </head>
 <body>
     <div class="container">
-        <h1 class="title">Wheter App</h1>
-        <div class="search-box">
-        <label class="search-label"> Enter a city name:
-            <input type="text" class="search-input">
-        </label>
-        <button class="search-btn">Search</button>
+
+        <div class="weather-header">
+            <i class="fas fa-cloud-sun"></i>
+            <h1 class="title">Wheter App</h1>
         </div>
+
+        <div class="search-box">
+
+        <input type="text" class="search-input" placeholder="Enter a city name...">
+        <button class="search-btn">
+            <i class="fas fa-search"></i> Search
+        </button>
+
+        </div>
+
+        <div id="errorMessage" class="error-message">
+            <i class="fas fa-exclamattion-circle"></i>
+            <span id="errorText">Could not found the city</span>
+        </div>
+
         <div id="data-box">
-            <div class="data-box-1">
+
+            <div class="data-box-main">
                 <h2 class="city-name">City name</h2>
+                <div class="img-data-container">
                 <img class="img-data">
+                </div>
                 <h3 class="temperature">℃</h3>
             </div>
 
-            <div class="data-box-2">
-                <div class="humidity">humidity: <br> %</div>
-                <div class="wind-speed">Wind speed: km/h</div>
+            <div class="data-box-details">
+
+                <div class="detail-card">
+                    <div class="detail-label"><i class="fas fa-wind"></i>Wind Speed</div>
+                    <div class="detail-value" id="wind-speed">
+                        <span class="detail-unit">m/s</span>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-label"><i class="fas fa-humidity"></i>humidity</div>
+                    <div class="detail-value" id="humidity">
+                        <span class="detail-unit">%</span>
+                    </div>
+                </div>
+
             </div>
+
         </div>
     </div>
 
